@@ -1,0 +1,13 @@
+{
+  "name": "abdo",
+  "description": "Abdo personal page",
+  "repo": "https://github.com/hafsahafoassli-blip/register",
+  "owner": {
+    "username": "hafsahafoassli-blip",
+    "email": "hafsahafoassli@gmail.com"
+  },
+  "record": {
+    "URL": "https://github.com/hafsahafoassli-blip"
+  },
+  "proxied": false
+}
